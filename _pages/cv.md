@@ -12,7 +12,7 @@ redirect_from:
 
 Education
 ======
-* PhD candidate at RPTU Kaiserslautern - Computer Science Department, 2020-
+* PhD candidate at RPTU Kaiserslautern - Computer Science Department, 2020-2026
 * M.Sc. in METU - Mathematics Department, 2020
 * B.Sc. in METU - Computer Engineering Department, 2017
 
@@ -78,6 +78,10 @@ Master's Thesis
 
 Talks
 ======
++ [Aix-Marseille Université, MoVe seminar](https://move.lis-lab.fr/), "Infinite-state Games with Energy Semantics"
++ [RP 2026](https://math.utu.fi/rp26/), "Infinite-State Games with Energy Objectives Beyond Counters"
++ [Highlights 2026](https://highlights-conference.org/2026/), "Infinite-State Energy Games"
++ [ICALP 2026](https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/), "Infinite-State Games with Energy Objectives Beyond Counters"
 * [IRIF Automata Seminar](https://www.irif.fr/en/seminaires/automates/index) (October 24, 2025), "An Efficient Subclass of Fairness on Games on Graphs & Gadget Based Algorithms"
 * [Highlights 2025](https://highlights-conference.org/2025), "Fair Quantitative Games"
 * [University of Oxford, Verification Seminars](https://www.cs.ox.ac.uk/seminars/verification/) (June 12, 2025),  
@@ -103,16 +107,26 @@ Talks
 
 Sub/External reviews
 ======
-LICS'26, TACAS'26, AAAI'26, FSTTCS'25, MFCS'25, ICALP'25, CAV'25, ICALP'24, VMCAI'24, TACAS'24
+TACAS'27, LICS'26, TACAS'26, AAAI'26, FSTTCS'25, MFCS'25, ICALP'25, CAV'25, ICALP'24, VMCAI'24, TACAS'24
 
 Organization
 ======
-* “Games on Graphs” Workshop at Highlights Collaborative Research Week 2025  
-  September 8–10, 2025  
+* “Games on Graphs” Workshop at Highlights Collaborative Research Week (CREW) 2026, co-organised with [Keya Prakash](https://keya-prakash.github.io/)
+  September 8–10, 2025 
+  Saarland University
   Saarbrücken, Germany
+  
+* “Games on Graphs” Workshop at Highlights Collaborative Research Week (HCRW) 2025  
+  September 14-18, 2026
+  Institute of Science and Technology Astria (ISTA)
+  Vienna, Austria
   
 Research Visits
 ======
++ November 23 - 27, 2026
+  Aix-Marseille Université, LIS (Marseille, France)
+  Host: Karoliina Lehtinen
+  
 * October 20 - 24, 2025
   IRIF (Paris, France)
   Host: Thomas Colcombet
